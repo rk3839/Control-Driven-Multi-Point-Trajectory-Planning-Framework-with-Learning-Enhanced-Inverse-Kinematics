@@ -10,7 +10,8 @@ Requirements details will be updated soon!
 **🔥Code will be updated soon 🔥**
 
 ### ✅ Video Output
-
+<video src="https://github.com/user-attachments/assets/dcbaa3c4-7a3a-468d-ba17-ae8018e2e857" width="100%" controls>
+</video>
 
 ### ⚠️ Warning
 Thie proposed approach is developed and test using **ROS-1**. You may encounter issues in **ROS-2** like library/software/OS version compatibility error.
