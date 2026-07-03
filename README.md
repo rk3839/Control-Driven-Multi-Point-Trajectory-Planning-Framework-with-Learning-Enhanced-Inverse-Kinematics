@@ -14,7 +14,7 @@ Requirements details will be updated soon!
 </video>
 
 ### ⚠️ Warning
-Thie proposed approach is developed and test using **ROS-1**. You may encounter issues in **ROS-2** like library/software/OS version compatibility error.
+The proposed approach is developed and test using **ROS-1**. You may encounter issues in **ROS-2** like library/software/OS version compatibility error.
 
 #### 📋 Citation
 DoI link and Citation detals will be updated soon.
